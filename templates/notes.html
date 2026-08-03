@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<link rel="stylesheet" href="static/style.css">
+		<title>Notes page</title>
+	</head>
+	
+	<body>
+		<a href="http://127.0.0.1:5678/">Home</a>
+		<a href="http://127.0.0.1:5678/new_note">New Note Page</a>
+		<a href="http://127.0.0.1:5678/notes">Notes Page</a>
+		<h2>Add new staff</h2>
+		<table>
+			<tr>
+				<td>Date</td>
+				<td>Venue</td>
+				<td>Description</td>	
+			</tr>
+			
+			{% for meeting in data %}
+			<tr>
+				{% if meeting|length == 3 %}
+				<td>{{ date }}<td>
+				<td>{{ venue }}<td>
+				<td>{{ description }}<td>
+				
+				{% elif meeting|length == 2 %}
+				<td>{{ date }}<td>
+				<td>{{ venue }}<td>
+				<td><td>
+				{% endif %}
+			</tr>
+			{% endfor %}
+	</body>
+	
+	
+
+</html>

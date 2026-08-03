@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<link rel="stylesheet" href="static/style.css">
+		<title>New Meeting Note page</title>
+	</head>
+	
+	<body>
+		<a href="http://127.0.0.1:5678/">Home</a>
+		<a href="http://127.0.0.1:5678/new_note">New Note Page</a>
+		<a href="http://127.0.0.1:5678/notes">Notes Page</a>
+		<h2>Add new meeting</h2>
+		<form method="POST">
+			<label>Enter date: </label>
+			<input type="date" name="date" required><br>
+			<label>Enter venue: </label>
+			<input type="text" name ="venue" required><br>
+			<label>Meeting Notes: </label>
+			<textarea name="description"></textarea><br>
+			<br>
+			<input type="submit">
+		</form>
+	</body>
+	
+	
+
+</html>
